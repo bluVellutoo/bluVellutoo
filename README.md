@@ -1,3 +1,18 @@
-# Welcome 
-# <Center><img src="https://tryhackme-badges.s3.amazonaws.com/bluVellutoo.png" alt="Your Image Badge" /></Center>
+# موقع أثير الشخصي (Black / Green)
 
+موقع ويب شخصي باللغة العربية (RTL) بخلفية سوداء ونص أبيض/أخضر، مناسب كسيرة ذاتية تفاعلية وقابل للتعديل بسهولة.
+
+## الملفات
+- `index.html`: الأقسام الأساسية + صور العين في واجهة Hero.
+- `styles.css`: الألوان والتصميم (أسود + أخضر + أبيض) + التجاوب.
+- `script.js`: تبديل الوضع وحفظه في `localStorage` + تحديث سنة الفوتر.
+
+## ملاحظة
+إذا تبين تستخدمين صورك الخاصة مباشرة، فقط استبدلي روابط الصور داخل `index.html` في قسم `.hero-images`.
+
+## التشغيل محليًا
+```bash
+python -m http.server 4173
+```
+ثم افتحي:
+`http://localhost:4173`

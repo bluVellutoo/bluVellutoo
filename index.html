@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أثير | الهوية الشخصية</title>
+    <meta
+      name="description"
+      content="موقع شخصي لأثير بخلفية سوداء ونصوص خضراء/بيضاء لعرض السيرة الذاتية والمهارات والأعمال."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <nav class="nav container glass">
+        <a class="logo" href="#top">Ather</a>
+        <ul class="nav-links">
+          <li><a href="#about">من أنا</a></li>
+          <li><a href="#skills">المهارات</a></li>
+          <li><a href="#projects">الأعمال</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-toggle" aria-label="تبديل الوضع">
+          🌙
+        </button>
+      </nav>
+
+      <div class="hero-content container">
+        <div>
+          <p class="kicker">PERSONAL BRAND • BLACK / GREEN</p>
+          <h1>هلا، أنا <span>أثير</span></h1>
+          <p class="tagline">
+            واجهة شخصية بنفس الفايب المطلوب: خلفية سوداء، كلام أخضر وأبيض، وصور عين
+            فعلية داخل التصميم بشكل مرتب وجذاب.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">استعرضي أعمالي</a>
+            <a class="btn ghost" href="#contact">تواصل معي</a>
+          </div>
+        </div>
+
+        <div class="hero-images">
+          <img
+            src="https://images.unsplash.com/photo-1550089479-fe6ac8211647?auto=format&fit=crop&w=700&q=80"
+            alt="صورة عين خضراء"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1562664377-709f2c337eb2?auto=format&fit=crop&w=700&q=80"
+            alt="لقطة مقربة لعين بدرجات خضراء"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section container" id="about">
+        <h2>نبذة سريعة</h2>
+        <p>
+          أنا أثير، أصنع حضور رقمي يعكس شخصيتي، مهاراتي، وطموحي المهني. أحب تحويل
+          الأفكار إلى تجربة بصرية واضحة وأنيقة تساعدني أقدم نفسي بشكل احترافي.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>🎯 الهدف</h3>
+            <p>بناء هوية شخصية قوية وواضحة.</p>
+          </article>
+          <article class="card">
+            <h3>🧠 الاهتمامات</h3>
+            <p>التصميم، تطوير الويب، البراندنق، وصناعة المحتوى.</p>
+          </article>
+          <article class="card">
+            <h3>🌍 أسلوب العمل</h3>
+            <p>مرنة في العمل عن بُعد، منظمة، وسريعة التعلم.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt" id="skills">
+        <div class="container">
+          <h2>المهارات</h2>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <span>HTML / CSS</span>
+              <div class="bar"><i style="--value: 92%"></i></div>
+            </div>
+            <div class="skill-item">
+              <span>JavaScript</span>
+              <div class="bar"><i style="--value: 78%"></i></div>
+            </div>
+            <div class="skill-item">
+              <span>UI / UX</span>
+              <div class="bar"><i style="--value: 84%"></i></div>
+            </div>
+            <div class="skill-item">
+              <span>Personal Branding</span>
+              <div class="bar"><i style="--value: 90%"></i></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="projects">
+        <h2>أبرز الأعمال</h2>
+        <div class="projects-grid">
+          <article class="project">
+            <h3>Landing Page</h3>
+            <p>تصميم صفحة هبوط لهوية شخصية مع تركيز على الانطباع الأول.</p>
+            <a href="#">عرض المشروع</a>
+          </article>
+          <article class="project">
+            <h3>Visual Identity</h3>
+            <p>بناء لوحة ألوان وهوية محتوى متناسقة للبراند الشخصي.</p>
+            <a href="#">عرض المشروع</a>
+          </article>
+          <article class="project">
+            <h3>Portfolio CV</h3>
+            <p>موقع سيرة ذاتية تفاعلي قابل للتحديث المستمر.</p>
+            <a href="#">عرض المشروع</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt" id="contact">
+        <div class="container contact-wrap">
+          <div>
+            <h2>تواصل</h2>
+            <p>ضيفي بريدك وحساباتك، أو اربطي النموذج مع خدمة إرسال لاحقًا.</p>
+          </div>
+          <form class="contact-form" action="#" method="post">
+            <label>
+              الاسم
+              <input type="text" name="name" placeholder="اكتبي اسمك" />
+            </label>
+            <label>
+              البريد الإلكتروني
+              <input type="email" name="email" placeholder="name@email.com" />
+            </label>
+            <label>
+              الرسالة
+              <textarea name="message" rows="4" placeholder="اكتبي رسالتك"></textarea>
+            </label>
+            <button type="submit" class="btn primary">إرسال</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> أثير — نسخة شخصية.</p>
+        <a href="#top">↑ الأعلى</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,286 @@
+:root {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --card: #111111;
+  --text: #ffffff;
+  --muted: #b7ffc7;
+  --primary: #2ce26c;
+  --line: #1f6f37;
+  --shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
+}
+
+:root.dark {
+  --bg: #000000;
+  --surface: #050505;
+  --card: #0d0d0d;
+  --text: #ffffff;
+  --muted: #b8ffca;
+  --primary: #39ff85;
+  --line: #2a964d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Cairo", system-ui, sans-serif;
+  line-height: 1.8;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.glass {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.hero {
+  padding: 1.2rem 0 3rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.7rem 1rem;
+}
+
+.logo {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.theme-toggle {
+  border: 1px solid var(--line);
+  color: var(--text);
+  background: #000;
+  border-radius: 999px;
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+}
+
+.hero-content {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.kicker {
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.8rem);
+}
+
+h1 span {
+  color: var(--primary);
+}
+
+.tagline {
+  color: var(--muted);
+  margin: 1rem 0 1.6rem;
+}
+
+.hero-images {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.hero-images img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.actions {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.7rem 1rem;
+  border: 1px solid transparent;
+}
+
+.btn.primary {
+  background: var(--primary);
+  color: #001d0b;
+}
+
+.btn.ghost {
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.section {
+  padding: 3.4rem 0;
+}
+
+.section h2 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+.alt {
+  background: #040404;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.cards,
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.card,
+.project,
+.contact-form {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.card,
+.project {
+  padding: 1rem;
+}
+
+.skills-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.skill-item span {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.bar {
+  height: 11px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #0c2414;
+}
+
+.bar i {
+  display: block;
+  height: 100%;
+  width: var(--value);
+  background: linear-gradient(90deg, #2ce26c, #7dffab);
+}
+
+.project a,
+footer a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.contact-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+  align-items: start;
+}
+
+.contact-form {
+  padding: 1rem;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 700;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: #060606;
+  color: var(--text);
+  border-radius: 10px;
+  padding: 0.7rem;
+  font-family: inherit;
+}
+
+footer {
+  padding: 1rem 0 2rem;
+}
+
+.footer-inner {
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media (max-width: 900px) {
+  .nav {
+    flex-wrap: wrap;
+    gap: 0.7rem;
+  }
+
+  .nav-links {
+    width: 100%;
+    order: 3;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-content,
+  .contact-wrap {
+    grid-template-columns: 1fr;
+  }
+}
